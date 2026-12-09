@@ -60,11 +60,7 @@ Soy Dani y me estoy formando como desarrollador. Disfruto especialmente la parte
   <tr>
     <td><b>🎨 Frontend</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=react" width="48" alt="React" title="React" />
-      <img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" title="Next.js" />
-      <img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" title="TypeScript" />
       <img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript" />
-      <img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" title="Tailwind CSS" />
       <img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" title="HTML5" />
       <img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" title="CSS3" />
     </td>
@@ -85,7 +81,6 @@ Soy Dani y me estoy formando como desarrollador. Disfruto especialmente la parte
     <td>
       <img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" title="MySQL" />
       <img src="https://skillicons.dev/icons?i=sqlite" width="48" alt="SQLite" title="SQLite" />
-      <img src="https://skillicons.dev/icons?i=supabase" width="48" alt="Supabase" title="Supabase" />
     </td>
   </tr>
   <tr>
